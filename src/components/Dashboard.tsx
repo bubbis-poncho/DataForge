@@ -16,8 +16,9 @@ const StatCard: React.FC<StatCardProps> = ({ title, value, icon, color, subtitle
   <Card hover className="relative overflow-hidden border-neutral-L3-02/10 shadow-seb-s hover:shadow-seb-m transition-all duration-300">
     <div className="absolute top-0 right-0 w-32 h-32 -mr-8 -mt-8 rounded-full opacity-[0.03]" style={{ backgroundColor: color }} />
     <CardContent className="flex items-center gap-5 p-6">
-      <div className="p-4 rounded-xl shadow-sm" style={{ backgroundColor: `${color}15` }}>
-        <div style={{ color }} className="opacity-90">{React.cloneElement(icon as React.ReactElement, { size: 28 })}</div>
+      <div className="relative p-4 rounded-xl shadow-sm overflow-hidden">
+        <div className="absolute inset-0 opacity-[0.08]" style={{ backgroundColor: color }} />
+        <div style={{ color }} className="relative opacity-90">{React.cloneElement(icon as React.ReactElement, { size: 28 })}</div>
       </div>
       <div>
         <p className="text-[11px] font-bold text-neutral-L3-03 uppercase tracking-[0.1em]">{title}</p>
@@ -64,19 +65,19 @@ export const Dashboard: React.FC = () => {
           title="Total Schemas"
           value={schemas.length}
           icon={<Database className="w-6 h-6" />}
-          color="#003824"
+          color="hsl(var(--primary))"
         />
         <StatCard
           title="Total Entities"
           value={totalEntities}
           icon={<FileJson className="w-6 h-6" />}
-          color="#8B5CF6"
+          color="hsl(var(--status-info))"
         />
         <StatCard
           title="Relationships"
           value={totalRelationships}
           icon={<Link className="w-6 h-6" />}
-          color="#EC4899"
+          color="hsl(var(--status-warning))"
         />
         <StatCard
           title="Avg. Fields/Schema"
@@ -85,7 +86,7 @@ export const Dashboard: React.FC = () => {
             : 0
           }
           icon={<TrendingUp className="w-6 h-6" />}
-          color="#005FB3"
+          color="hsl(var(--status-positive))"
         />
       </div>
 
@@ -101,7 +102,14 @@ export const Dashboard: React.FC = () => {
             <div className="space-y-4">
               {schemaStats.map((stat, index) => {
                 const percentage = totalEntities > 0 ? (stat.count / totalEntities) * 100 : 0;
-                const colors = ['#003824', '#027839', '#60CD18', '#005FB3', '#8F530A', '#131313'];
+                const colors = [
+                  'hsl(var(--primary))',
+                  'hsl(var(--status-positive))',
+                  'hsl(var(--brand-accent))',
+                  'hsl(var(--status-info))',
+                  'hsl(var(--status-warning))',
+                  'hsl(var(--foreground))'
+                ];
                 const color = colors[index % colors.length];
 
                 return (

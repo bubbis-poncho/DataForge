@@ -42,6 +42,7 @@ export interface Schema {
   name: string;
   description?: string;
   fields: SchemaField[];
+  position?: { x: number; y: number };
   createdAt: string;
   updatedAt: string;
 }

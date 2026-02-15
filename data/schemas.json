@@ -1,0 +1,2438 @@
+[
+  {
+    "id": "dataset_1",
+    "name": "dataset_1",
+    "description": "Imported from JSON - 13 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.274Z",
+    "updatedAt": "2026-02-15T15:52:46.274Z"
+  },
+  {
+    "id": "dataset_10",
+    "name": "dataset_10",
+    "description": "Imported from JSON - 34 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.290Z",
+    "updatedAt": "2026-02-15T15:52:46.290Z"
+  },
+  {
+    "id": "dataset_11",
+    "name": "dataset_11",
+    "description": "Imported from JSON - 49 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.303Z",
+    "updatedAt": "2026-02-15T15:52:46.303Z"
+  },
+  {
+    "id": "dataset_12",
+    "name": "dataset_12",
+    "description": "Imported from JSON - 34 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.320Z",
+    "updatedAt": "2026-02-15T15:52:46.320Z"
+  },
+  {
+    "id": "dataset_13",
+    "name": "dataset_13",
+    "description": "Imported from JSON - 26 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.336Z",
+    "updatedAt": "2026-02-15T15:52:46.336Z"
+  },
+  {
+    "id": "dataset_14",
+    "name": "dataset_14",
+    "description": "Imported from JSON - 35 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.354Z",
+    "updatedAt": "2026-02-15T15:52:46.354Z"
+  },
+  {
+    "id": "dataset_15",
+    "name": "dataset_15",
+    "description": "Imported from JSON - 44 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.369Z",
+    "updatedAt": "2026-02-15T15:52:46.369Z"
+  },
+  {
+    "id": "dataset_16",
+    "name": "dataset_16",
+    "description": "Imported from JSON - 35 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.385Z",
+    "updatedAt": "2026-02-15T15:52:46.385Z"
+  },
+  {
+    "id": "dataset_17",
+    "name": "dataset_17",
+    "description": "Imported from JSON - 24 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.403Z",
+    "updatedAt": "2026-02-15T15:52:46.403Z"
+  },
+  {
+    "id": "dataset_18",
+    "name": "dataset_18",
+    "description": "Imported from JSON - 51 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.420Z",
+    "updatedAt": "2026-02-15T15:52:46.420Z"
+  },
+  {
+    "id": "dataset_19",
+    "name": "dataset_19",
+    "description": "Imported from JSON - 22 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.435Z",
+    "updatedAt": "2026-02-15T15:52:46.435Z"
+  },
+  {
+    "id": "dataset_2",
+    "name": "dataset_2",
+    "description": "Imported from JSON - 39 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.451Z",
+    "updatedAt": "2026-02-15T15:52:46.451Z"
+  },
+  {
+    "id": "dataset_20",
+    "name": "dataset_20",
+    "description": "Imported from JSON - 17 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.469Z",
+    "updatedAt": "2026-02-15T15:52:46.469Z"
+  },
+  {
+    "id": "dataset_21",
+    "name": "dataset_21",
+    "description": "Imported from JSON - 14 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.485Z",
+    "updatedAt": "2026-02-15T15:52:46.485Z"
+  },
+  {
+    "id": "dataset_22",
+    "name": "dataset_22",
+    "description": "Imported from JSON - 32 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.502Z",
+    "updatedAt": "2026-02-15T15:52:46.502Z"
+  },
+  {
+    "id": "dataset_23",
+    "name": "dataset_23",
+    "description": "Imported from JSON - 20 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.513Z",
+    "updatedAt": "2026-02-15T15:52:46.513Z"
+  },
+  {
+    "id": "dataset_24",
+    "name": "dataset_24",
+    "description": "Imported from JSON - 30 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.524Z",
+    "updatedAt": "2026-02-15T15:52:46.524Z"
+  },
+  {
+    "id": "dataset_25",
+    "name": "dataset_25",
+    "description": "Imported from JSON - 28 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.535Z",
+    "updatedAt": "2026-02-15T15:52:46.535Z"
+  },
+  {
+    "id": "dataset_26",
+    "name": "dataset_26",
+    "description": "Imported from JSON - 34 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "reference",
+        "validation": {
+          "required": true,
+          "unique": true
+        },
+        "referenceSchema": "dataset_27",
+        "relationshipType": "many-to-one"
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.543Z",
+    "updatedAt": "2026-02-15T15:53:05.168Z"
+  },
+  {
+    "id": "dataset_27",
+    "name": "dataset_27",
+    "description": "Imported from JSON - 26 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.552Z",
+    "updatedAt": "2026-02-15T15:52:46.552Z"
+  },
+  {
+    "id": "dataset_28",
+    "name": "dataset_28",
+    "description": "Imported from JSON - 54 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.560Z",
+    "updatedAt": "2026-02-15T15:52:46.560Z"
+  },
+  {
+    "id": "dataset_29",
+    "name": "test_name",
+    "description": "Imported from JSON - 26 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.571Z",
+    "updatedAt": "2026-02-15T16:06:41.793Z",
+    "position": {
+      "x": 71.24999999999994,
+      "y": 4622.5
+    }
+  },
+  {
+    "id": "dataset_3",
+    "name": "dataset_3",
+    "description": "Imported from JSON - 39 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.580Z",
+    "updatedAt": "2026-02-15T15:52:46.580Z"
+  },
+  {
+    "id": "dataset_30",
+    "name": "dataset_30",
+    "description": "Imported from JSON - 22 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.589Z",
+    "updatedAt": "2026-02-15T15:52:46.589Z"
+  },
+  {
+    "id": "dataset_31",
+    "name": "dataset_31",
+    "description": "Imported from JSON - 48 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.599Z",
+    "updatedAt": "2026-02-15T15:52:46.599Z"
+  },
+  {
+    "id": "dataset_32",
+    "name": "dataset_32",
+    "description": "Imported from JSON - 55 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.607Z",
+    "updatedAt": "2026-02-15T15:52:46.607Z"
+  },
+  {
+    "id": "dataset_33",
+    "name": "dataset_33",
+    "description": "Imported from JSON - 14 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.621Z",
+    "updatedAt": "2026-02-15T15:52:46.621Z"
+  },
+  {
+    "id": "dataset_34",
+    "name": "dataset_34",
+    "description": "Imported from JSON - 21 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.630Z",
+    "updatedAt": "2026-02-15T15:52:46.630Z"
+  },
+  {
+    "id": "dataset_35",
+    "name": "dataset_35",
+    "description": "Imported from JSON - 42 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.641Z",
+    "updatedAt": "2026-02-15T15:52:46.641Z"
+  },
+  {
+    "id": "dataset_36",
+    "name": "dataset_36",
+    "description": "Imported from JSON - 17 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.651Z",
+    "updatedAt": "2026-02-15T15:52:46.651Z"
+  },
+  {
+    "id": "dataset_37",
+    "name": "dataset_37",
+    "description": "Imported from JSON - 36 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.662Z",
+    "updatedAt": "2026-02-15T15:52:46.662Z"
+  },
+  {
+    "id": "dataset_38",
+    "name": "dataset_38",
+    "description": "Imported from JSON - 31 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.670Z",
+    "updatedAt": "2026-02-15T15:52:46.670Z"
+  },
+  {
+    "id": "dataset_39",
+    "name": "dataset_39",
+    "description": "Imported from JSON - 14 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.681Z",
+    "updatedAt": "2026-02-15T15:52:46.681Z"
+  },
+  {
+    "id": "dataset_4",
+    "name": "dataset_4",
+    "description": "Imported from JSON - 19 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.691Z",
+    "updatedAt": "2026-02-15T15:52:46.691Z"
+  },
+  {
+    "id": "dataset_40",
+    "name": "dataset_40",
+    "description": "Imported from JSON - 16 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.702Z",
+    "updatedAt": "2026-02-15T15:52:46.702Z"
+  },
+  {
+    "id": "dataset_41",
+    "name": "dataset_41",
+    "description": "Imported from JSON - 56 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.710Z",
+    "updatedAt": "2026-02-15T15:52:46.710Z"
+  },
+  {
+    "id": "dataset_42",
+    "name": "dataset_42",
+    "description": "Imported from JSON - 14 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.722Z",
+    "updatedAt": "2026-02-15T15:52:46.722Z"
+  },
+  {
+    "id": "dataset_43",
+    "name": "dataset_43",
+    "description": "Imported from JSON - 33 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.731Z",
+    "updatedAt": "2026-02-15T15:52:46.731Z"
+  },
+  {
+    "id": "dataset_44",
+    "name": "dataset_44",
+    "description": "Imported from JSON - 59 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.741Z",
+    "updatedAt": "2026-02-15T15:52:46.741Z"
+  },
+  {
+    "id": "dataset_45",
+    "name": "dataset_45",
+    "description": "Imported from JSON - 14 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.749Z",
+    "updatedAt": "2026-02-15T15:52:46.749Z"
+  },
+  {
+    "id": "dataset_5",
+    "name": "dataset_5",
+    "description": "Imported from JSON - 41 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.758Z",
+    "updatedAt": "2026-02-15T15:52:46.758Z"
+  },
+  {
+    "id": "dataset_6",
+    "name": "dataset_6",
+    "description": "Imported from JSON - 12 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.766Z",
+    "updatedAt": "2026-02-15T15:52:46.766Z"
+  },
+  {
+    "id": "dataset_7",
+    "name": "dataset_7",
+    "description": "Imported from JSON - 46 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.775Z",
+    "updatedAt": "2026-02-15T15:52:46.775Z"
+  },
+  {
+    "id": "dataset_8",
+    "name": "dataset_8",
+    "description": "Imported from JSON - 55 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.782Z",
+    "updatedAt": "2026-02-15T15:52:46.782Z"
+  },
+  {
+    "id": "dataset_9",
+    "name": "dataset_9",
+    "description": "Imported from JSON - 31 records",
+    "fields": [
+      {
+        "id": "id",
+        "name": "id",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "name",
+        "name": "name",
+        "type": "string",
+        "validation": {
+          "required": true,
+          "unique": true
+        }
+      },
+      {
+        "id": "value",
+        "name": "value",
+        "type": "number",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "active",
+        "name": "active",
+        "type": "boolean",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      },
+      {
+        "id": "createdat",
+        "name": "createdAt",
+        "type": "date",
+        "validation": {
+          "required": true,
+          "unique": false
+        }
+      }
+    ],
+    "createdAt": "2026-02-15T15:52:46.805Z",
+    "updatedAt": "2026-02-15T15:52:46.805Z"
+  }
+]

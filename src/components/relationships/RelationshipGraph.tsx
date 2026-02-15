@@ -12,7 +12,6 @@ import {
   Edge,
   useNodesState,
   useEdgesState,
-  useReactFlow,
   ReactFlowProvider,
   MarkerType,
   ConnectionMode,
@@ -21,14 +20,17 @@ import {
   type Connection,
   type EdgeProps,
   getBezierPath,
-  BaseEdge,
   EdgeLabelRenderer,
   BackgroundVariant,
+  useReactFlow,
+  type ReactFlowInstance,
+  BaseEdge,
 } from '@xyflow/react';
 import '@xyflow/react/dist/style.css';
 import Dagre from '@dagrejs/dagre';
 import { useStore } from '../../stores/useStore';
 import { Card, CardHeader, CardContent, Button } from '../ui';
+import { EditableLabel } from '../ui/EditableLabel';
 import {
   Layers,
   Database,
@@ -135,6 +137,9 @@ interface SchemaNodeData {
   onAddRelationship: (id: string) => void;
   onManageFields: (id: string) => void;
   onBrowseData: (id: string) => void;
+  onRename: (newName: string) => void;
+  onAddField: () => void;
+  onDelete: () => void;
 }
 
 const SchemaNode = ({ id, data, selected }: { id: string; data: SchemaNodeData; selected?: boolean }) => {
@@ -145,8 +150,8 @@ const SchemaNode = ({ id, data, selected }: { id: string; data: SchemaNodeData; 
   return (
     <div
       className={`
-        rounded-lg overflow-hidden transition-all duration-300 min-w-[220px] max-w-[260px]
-        border-2 bg-card
+        rounded-lg overflow-hidden transition-all duration-300 min-w-[240px] max-w-[280px]
+        border-2 bg-card group/node
         ${selected ? 'ring-2 ring-offset-2 ring-offset-background' : ''}
       `}
       style={{
@@ -161,11 +166,28 @@ const SchemaNode = ({ id, data, selected }: { id: string; data: SchemaNodeData; 
         className="px-3 py-2.5 flex items-center justify-between"
         style={{ backgroundColor: `${data.color}15` }}
       >
-        <div className="flex items-center gap-2 min-w-0">
+        <div className="flex items-center gap-2 min-w-0 flex-1">
           <Database className="w-4 h-4 flex-shrink-0" style={{ color: data.color }} />
-          <span className="font-semibold text-sm text-foreground truncate">{data.label}</span>
+          <EditableLabel
+            initialValue={data.label}
+            onSave={data.onRename}
+            className="font-semibold text-sm text-foreground truncate block"
+            inputClassName="text-sm font-semibold"
+          />
         </div>
         <div className="flex items-center gap-1.5 flex-shrink-0">
+          <button
+            onClick={(e) => {
+              e.stopPropagation();
+              if (confirm(`Are you sure you want to delete schema "${data.label}"?`)) {
+                data.onDelete();
+              }
+            }}
+            className="text-muted-foreground hover:text-red-500 opacity-0 group-hover/node:opacity-100 transition-opacity p-1"
+            title="Delete Schema"
+          >
+            <Trash2 className="w-3.5 h-3.5" />
+          </button>
           <span
             className="text-[10px] font-medium px-1.5 py-0.5 rounded-full"
             style={{ backgroundColor: `${data.color}25`, color: data.color }}
@@ -184,6 +206,11 @@ const SchemaNode = ({ id, data, selected }: { id: string; data: SchemaNodeData; 
               flex items-center gap-2 px-1.5 py-1 rounded text-xs transition-colors group
               ${data.connectedFields.has(field.name) ? 'bg-muted/50' : 'hover:bg-muted/30'}
             `}
+            onClick={(e) => {
+              e.stopPropagation();
+              data.onManageFields(id); // Using manage fields for now as "Edit Field"
+            }}
+            title="Click to edit fields"
           >
             <span className={`flex-shrink-0 ${data.connectedFields.has(field.name) ? '' : 'text-muted-foreground'}`}>
               {data.connectedFields.has(field.name) ? <Link2 className="w-3 h-3" style={{ color: data.color }} /> : (fieldTypeIcons[field.type] || <Type className="w-3 h-3" />)}
@@ -198,6 +225,18 @@ const SchemaNode = ({ id, data, selected }: { id: string; data: SchemaNodeData; 
             <span className="text-muted-foreground text-[10px] flex-shrink-0">{field.type}</span>
           </div>
         ))}
+
+        {/* Add Field Button */}
+        <button
+          onClick={(e) => {
+            e.stopPropagation();
+            data.onAddField();
+          }}
+          className="flex items-center gap-2 w-full px-1.5 py-1.5 text-xs text-muted-foreground hover:text-brand-primary hover:bg-brand-primary/10 rounded transition-colors mt-1 mb-1"
+        >
+          <Plus className="w-3 h-3" />
+          <span>Add Field</span>
+        </button>
 
         {!data.isExpanded && hasMore && (
           <button
@@ -508,8 +547,20 @@ export const resetConnectionContext = () => {
 };
 
 const RelationshipGraphInner: React.FC = () => {
-  const { schemas, entities, relationships, openModal, setActiveSchema } = useStore();
-  const { fitView } = useReactFlow();
+  const {
+    schemas,
+    entities,
+    relationships,
+    openModal,
+    setActiveSchema,
+    addSchema,
+    updateSchema,
+    deleteSchema,
+    setEditingSchema,
+    updateSchemaPosition,
+    activeSchema // to know if we are focusing on one
+  } = useStore();
+  const { fitView, screenToFlowPosition, getNodes } = useReactFlow();
   const [expandedNodes, setExpandedNodes] = useState<Set<string>>(new Set());
   const [showLegend, setShowLegend] = useState(true);
   const [layoutDirection, setLayoutDirection] = useState<'TB' | 'LR'>('LR');
@@ -573,10 +624,24 @@ const RelationshipGraphInner: React.FC = () => {
               useStore.getState().setActiveView('entities');
             }
           },
+          onRename: (newName: string) => {
+            updateSchema(schema.id, { name: newName });
+          },
+          onDelete: () => {
+            deleteSchema(schema.id);
+          },
+          onAddField: () => {
+            // Open detailed editor or simple prompt?
+            // For Visual Forge, let's open the Modal for now or side panel
+            setEditingSchema(schema);
+            // We might want a specific mode to just add field?
+            // For now simpler: open SchemaDetails or SchemaForm
+            useStore.getState().openModal('edit-schema');
+          }
         } as SchemaNodeData,
       };
     });
-  }, [schemas, entities, relationships, expandedNodes, toggleExpand]);
+  }, [schemas, entities, relationships, expandedNodes, toggleExpand, addSchema, updateSchema, deleteSchema, openModal, setEditingSchema, setActiveSchema]);
 
   // Build edges
   const builtEdges: Edge[] = useMemo(() => {
@@ -609,18 +674,66 @@ const RelationshipGraphInner: React.FC = () => {
       .filter(Boolean) as Edge[];
   }, [relationships, schemas]);
 
-  // Apply dagre layout
+  // Apply dagre layout OR use existing positions
   const layoutedNodes = useMemo(() => {
     if (builtNodes.length === 0) return [];
-    return getAutoLayout(builtNodes, builtEdges, layoutDirection);
-  }, [builtNodes, builtEdges, layoutDirection]);
+
+    // Check if any node is missing position or if we want to force auto-layout
+    // For now, if ALL nodes have positions, we respect them. If ANY is missing (like new ones without pos), we might need logic.
+    // Simpler approach for Visual Forge:
+    // 1. If builtNodes have overrides from DnD, they update store.
+    // 2. Initial load: use store positions. If (0,0), run Dagre.
+    // 3. We only run Dagre if we explicitly ask for it OR if it's the very first render and no positions exist.
+
+    const nodesWithPositions = builtNodes.map(node => {
+      const schema = schemas.find(s => s.id === node.id);
+      if (schema?.position) {
+        return { ...node, position: schema.position };
+      }
+      return node;
+    });
+
+    const unpositionedCount = nodesWithPositions.filter(n => n.position.x === 0 && n.position.y === 0).length;
+
+    // Only auto-layout if significantly unpositioned (e.g. init) and we haven't manually laid out yet.
+    // Or if user explicitly requests layout.
+    // For this implementation, we will use Dagre primarily unless manual override exists.
+    // BUT 'Visual Forge' implies manual control.
+
+    // Hybrid: Run Dagre only on nodes that are at (0,0) (newly created ones might default there).
+    // Actually, `getAutoLayout` returns new positions for ALL nodes.
+    // Let's stick to: Use Store Position if available. Else (0,0).
+    // If we want "Auto Layout" feature, we trigger it via button.
+
+    // IF many nodes are at 0,0 (initial import), run auto layout once.
+    if (unpositionedCount === builtNodes.length && unpositionedCount > 0) {
+      return getAutoLayout(builtNodes, builtEdges, layoutDirection);
+    }
+
+    return nodesWithPositions;
+
+  }, [builtNodes, builtEdges, layoutDirection, schemas]);
 
   const [nodes, setNodes, onNodesChange] = useNodesState(layoutedNodes);
   const [edges, setEdges, onEdgesChange] = useEdgesState(builtEdges);
 
-  // Sync when data changes
+  // Sync when data changes, BUT preserve current positions if creating items manually
   useEffect(() => {
-    setNodes(layoutedNodes);
+    // Merging logic:
+    // When schemas change (e.g. rename), we want to keep current node positions from ReactFlow state
+    // instead of resetting to store positions immediately, UNLESS store positions updated.
+
+    setNodes((nds) => {
+      // Map current nodes to a lookup for positions
+      const positionMap = new Map(nds.map(n => [n.id, n.position]));
+
+      return layoutedNodes.map(n => {
+        // If the layoutedNode comes from store with (0,0), might want to keep current dragging position?
+        // Actually `layoutedNodes` already respects store.position.
+        // If store is updated, we follow it.
+        return n;
+      });
+    });
     setEdges(builtEdges);
   }, [layoutedNodes, builtEdges, setNodes, setEdges]);
 
@@ -646,6 +759,30 @@ const RelationshipGraphInner: React.FC = () => {
     [schemas]
   );
 
+  const onNodeDragStop = useCallback((event: React.MouseEvent, node: Node, nodes: Node[]) => {
+    // Save new position
+    updateSchemaPosition(node.id, node.position);
+  }, [updateSchemaPosition]);
+
+  const onPaneClick = useCallback((event: React.MouseEvent) => {
+    // Logic for deselecting or handling pane clicks if needed
+  }, []);
+
+  const onPaneDoubleClick = useCallback((event: React.MouseEvent) => {
+    // Create new Schema at mouse position
+    const position = screenToFlowPosition({
+      x: event.clientX,
+      y: event.clientY,
+    });
+
+    addSchema({
+      name: `new_schema_${Math.floor(Math.random() * 1000)}`,
+      description: '',
+      fields: [{ id: 'id', name: 'id', type: 'string', validation: { required: true, unique: true } }],
+      position: position,
+    });
+  }, [screenToFlowPosition, addSchema]);
+
   const onNodeClick = useCallback((_: React.MouseEvent, node: Node) => {
     setActiveSchema(node.id);
   }, [setActiveSchema]);
@@ -655,7 +792,6 @@ const RelationshipGraphInner: React.FC = () => {
     setNodes(newNodes);
     setTimeout(() => fitView({ padding: 0.15, duration: 500 }), 50);
   }, [nodes, edges, layoutDirection, setNodes, fitView]);
-
   const toggleLayoutDirection = useCallback(() => {
     const newDir = layoutDirection === 'TB' ? 'LR' : 'TB';
     setLayoutDirection(newDir);
@@ -727,6 +863,9 @@ const RelationshipGraphInner: React.FC = () => {
               onEdgesChange={onEdgesChange}
               onConnect={onConnect}
               onNodeClick={onNodeClick}
+              onNodeDragStop={onNodeDragStop}
+              onPaneClick={onPaneClick}
+              onPaneDoubleClick={onPaneDoubleClick}
               nodeTypes={nodeTypes}
               edgeTypes={edgeTypes}
               connectionMode={ConnectionMode.Loose}

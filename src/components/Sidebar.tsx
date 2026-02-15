@@ -66,6 +66,7 @@ export const Sidebar: React.FC = () => {
       </div>
 
       {/* Navigation */}
+      {/* Navigation */}
       <nav className="p-4 space-y-2 flex-shrink-0">
         {navItems.map((item) => {
           const Icon = item.icon;
@@ -80,7 +81,7 @@ export const Sidebar: React.FC = () => {
                 transition-all duration-200 group
                 ${isActive
                   ? 'bg-neutral-L1-01 text-brand-primary shadow-seb-s border border-neutral-L3-02/10'
-                  : 'text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-02/60'
+                  : 'text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-02'
                 }
                 ${sidebarCollapsed ? 'justify-center px-2' : ''}
               `}
@@ -98,7 +99,7 @@ export const Sidebar: React.FC = () => {
             onClick={() => setActiveView('dev-data')}
             className={`
               w-full flex items-center gap-3 px-4 py-3 rounded-lg
-              transition-all duration-200 group text-amber-500 hover:text-amber-600 hover:bg-amber-500/10
+              transition-all duration-200 group text-amber-500 hover:text-amber-600 hover:bg-neutral-L1-02
               ${activeView === 'dev-data' ? 'bg-amber-500/10 border border-amber-500/20' : ''}
               ${sidebarCollapsed ? 'justify-center px-2' : ''}
             `}
@@ -115,7 +116,7 @@ export const Sidebar: React.FC = () => {
             onClick={() => setImportModalOpen(true)}
             className={`
               w-full flex items-center gap-3 px-4 py-2.5 rounded-seb
-              transition-all duration-200 text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-01/60
+              transition-all duration-200 text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-02
               ${sidebarCollapsed ? 'justify-center px-2' : ''}
             `}
             title={sidebarCollapsed ? 'Import JSON' : undefined}
@@ -134,7 +135,7 @@ export const Sidebar: React.FC = () => {
             }}
             className={`
               w-full flex items-center gap-3 px-4 py-3 rounded-seb
-              transition-all duration-200 text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-01/60
+              transition-all duration-200 text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-02
               ${sidebarCollapsed ? 'justify-center px-2' : ''}
             `}
             title={sidebarCollapsed ? 'Export All' : undefined}
@@ -151,7 +152,7 @@ export const Sidebar: React.FC = () => {
           <div className="flex-shrink-0 mb-3 px-3">
             <p className="text-[11px] font-bold text-neutral-L3-03 uppercase tracking-[0.1em]">Schemas</p>
           </div>
-          <div className="flex-1 overflow-y-auto space-y-1 pr-2 custom-scrollbar">
+          <div className="flex-1 overflow-y-auto space-y-1 pr-2">
             {schemas.map((schema) => {
               const isActive = activeSchema === schema.id;
 
@@ -167,7 +168,7 @@ export const Sidebar: React.FC = () => {
                       transition-all duration-200 text-left
                       ${isActive
                       ? 'bg-neutral-L1-01 text-brand-primary font-medium shadow-seb-xs border border-neutral-L3-02/10'
-                      : 'text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-01/40'
+                      : 'text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-02'
                     }
                     `}
                 >
@@ -195,7 +196,7 @@ export const Sidebar: React.FC = () => {
                 transition-all duration-200
                 ${activeSchema === schema.id
                   ? 'bg-neutral-L1-01 text-brand-primary shadow-seb-xs border border-neutral-L3-02/10'
-                  : 'text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-01/40'
+                  : 'text-neutral-L3-03 hover:text-brand-primary hover:bg-neutral-L1-02'
                 }
               `}
               title={schema.name}

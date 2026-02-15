@@ -98,6 +98,7 @@ interface Store extends AppState {
   // Schema Actions
   addSchema: (schema: Omit<Schema, 'id' | 'createdAt' | 'updatedAt'>) => void;
   updateSchema: (id: string, schema: Partial<Schema>) => void;
+  updateSchemaPosition: (id: string, position: { x: number; y: number }) => void;
   deleteSchema: (id: string) => void;
   setActiveSchema: (id: string | null) => void;
 
@@ -195,6 +196,17 @@ export const useStore = create<Store>()(
           return { schemas: newSchemas };
         });
         get().addToast({ type: 'success', message: 'Schema updated successfully' });
+        get().addToast({ type: 'success', message: 'Schema updated successfully' });
+      },
+
+      updateSchemaPosition: (id, position) => {
+        set((state) => {
+          const newSchemas = state.schemas.map((s) =>
+            s.id === id ? { ...s, position, updatedAt: new Date().toISOString() } : s
+          );
+          if (isDevMode) saveSchemasToLocalFile(newSchemas);
+          return { schemas: newSchemas };
+        });
       },
 
       deleteSchema: (id) => {
@@ -329,9 +341,39 @@ export const useStore = create<Store>()(
           ...relationship,
           id: nanoid(),
         };
-        set((state) => ({
-          relationships: [...state.relationships, newRelationship],
-        }));
+
+        set((state) => {
+          // Update the source schema to reflect the reference
+          const updatedSchemas = state.schemas.map((schema) => {
+            if (schema.name === relationship.sourceSchema) {
+              return {
+                ...schema,
+                updatedAt: new Date().toISOString(),
+                fields: schema.fields.map((field) => {
+                  if (field.name === relationship.sourceField) {
+                    return {
+                      ...field,
+                      type: 'reference' as FieldType,
+                      referenceSchema: relationship.targetSchema,
+                      relationshipType: relationship.type,
+                    };
+                  }
+                  return field;
+                }),
+              };
+            }
+            return schema;
+          });
+
+          if (isDevMode) {
+            saveSchemasToLocalFile(updatedSchemas);
+          }
+
+          return {
+            relationships: [...state.relationships, newRelationship],
+            schemas: updatedSchemas,
+          };
+        });
         get().addToast({ type: 'success', message: 'Relationship created' });
       },
 
