@@ -1,0 +1,316 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* SEB Green Design System - Light Mode */
+    --background: 0 0% 100%;
+    /* L1.neutral-01 #FFFFFF */
+    --foreground: 180 4% 4%;
+    /* Grey 30 #0A0B0B */
+
+    --card: 0 0% 100%;
+    --card-foreground: 180 4% 4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 180 4% 4%;
+
+    --primary: 156 100% 11%;
+    /* #003824 - Green 27 */
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 180 3% 96%;
+    /* L1.neutral-02 #F4F5F5 approx */
+    --secondary-foreground: 180 4% 4%;
+
+    --muted: 180 3% 91%;
+    /* L2.neutral-01 #E6E9E9 approx */
+    --muted-foreground: 180 2% 40%;
+    /* Grey 13 #6D7471 approx */
+
+    --accent: 156 100% 95%;
+    --accent-foreground: 156 100% 11%;
+
+    --destructive: 4 81% 40%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 180 3% 87%;
+    /* Grey 7 #DFE1E1 */
+    --input: 180 3% 87%;
+    --ring: 156 100% 11%;
+
+    --radius: 4px;
+    /* radius.s */
+
+    /* SEB Layer Variables - Light */
+    --seb-l1-01: #FFFFFF;
+    --seb-l1-02: #F4F5F5;
+    --seb-l2-01: #E6E9E9;
+    --seb-l2-02: #FFFFFF;
+    --seb-l3-01: #0A0B0B;
+    --seb-l3-02: #EAEBEB;
+    --seb-l3-03: #D5D7D7;
+  }
+
+  .dark {
+    /* SEB Green Design System - Dark Mode */
+    --background: 180 4% 4%;
+    /* L1.neutral-01 #0A0B0B */
+    --foreground: 120 3% 97%;
+    /* Grey 3 #F7F8F7 */
+
+    --card: 180 4% 8%;
+    /* Lifted above background for contrast (~#131514) */
+    --card-foreground: 120 3% 97%;
+
+    --popover: 180 4% 4%;
+    --popover-foreground: 120 3% 97%;
+
+    --primary: 156 100% 11%;
+    /* Green 27 remains primary */
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 180 3% 10%;
+    /* L1.neutral-01 #191A1A approx */
+    --secondary-foreground: 120 3% 97%;
+
+    --muted: 180 3% 10%;
+    /* L2.neutral-01 #191A1A */
+    --muted-foreground: 180 3% 60%;
+    /* Grey 13 #A0A6A4 */
+
+    --accent: 180 3% 15%;
+    --accent-foreground: 120 3% 97%;
+
+    --destructive: 4 81% 40%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 180 3% 27%;
+    /* Grey 22 #454A48 */
+    --input: 180 3% 27%;
+    --ring: 156 100% 11%;
+
+    /* SEB Layer Variables - Dark */
+    --seb-l1-01: #0A0B0B;
+    --seb-l1-02: #0A0B0B;
+    --seb-l2-01: #191A1A;
+    --seb-l2-02: #191A1A;
+    --seb-l3-01: #F7F8F7;
+    --seb-l3-02: #282A29;
+    --seb-l3-03: #A0A6A4;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'SEB Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-secondary rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground;
+  }
+}
+
+@layer utilities {
+  .animate-slide-in {
+    animation: slideIn 0.3s ease-out;
+  }
+
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateX(100%);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.2s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.2s ease-out;
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+/* React Flow custom styles */
+.react-flow__node {
+  cursor: pointer;
+}
+
+.react-flow__controls {
+  background-color: hsl(var(--card)) !important;
+  border: 1px solid hsl(var(--border)) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
+}
+
+.react-flow__controls-button {
+  background-color: hsl(var(--card)) !important;
+  border-bottom: 1px solid hsl(var(--border)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.react-flow__controls-button:hover {
+  background-color: hsl(var(--secondary)) !important;
+}
+
+.react-flow__minimap {
+  background-color: hsl(var(--card)) !important;
+  border: 1px solid hsl(var(--border)) !important;
+  border-radius: var(--radius) !important;
+}
+
+/* Recharts custom styles */
+.recharts-cartesian-axis-tick-value {
+  fill: hsl(var(--muted-foreground)) !important;
+}
+
+.recharts-legend-item-text {
+  color: hsl(var(--muted-foreground)) !important;
+}
+
+.recharts-tooltip-wrapper {
+  outline: none !important;
+}
+
+.recharts-default-tooltip {
+  background-color: hsl(var(--card)) !important;
+  border-color: hsl(var(--border)) !important;
+  border-radius: var(--radius) !important;
+}
+
+/* Form elements */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  @apply ring-2 ring-primary ring-offset-2 ring-offset-background;
+}
+
+input[type="checkbox"] {
+  @apply rounded border-border bg-card;
+}
+
+input[type="checkbox"]:checked {
+  @apply bg-primary border-primary;
+}
+
+/* Selection */
+::selection {
+  background: hsl(var(--primary) / 0.3);
+  color: hsl(var(--foreground));
+}
+
+/* ─── React Flow Graph Overrides ───── */
+.react-flow__edge-path {
+  transition: stroke-width 0.2s ease;
+}
+
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke-width: 3 !important;
+}
+
+.react-flow__handle {
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.react-flow__node:hover .react-flow__handle {
+  opacity: 1;
+}
+
+.react-flow__connection-line {
+  animation: connection-pulse 1s ease-in-out infinite;
+}
+
+@keyframes connection-pulse {
+
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Smooth node drag */
+.react-flow__node.dragging {
+  z-index: 1000 !important;
+}
+
+/* ─── Custom Scrollbar ───── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.4);
+}
+
+/* ─── Focus-visible for accessibility ───── */
+:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
